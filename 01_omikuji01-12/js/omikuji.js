@@ -48,7 +48,7 @@ const omikujiText = document.getElementById("omikujiText");
 btn1.addEventListener(
   "click",
   function () {
-    let resultTextImage = [
+     let resultTextImage = [
       "./img/omikuji_daikichi.png",
       "./img/omikuji_kichi.png",
       "./img/omikuji_chuukichi.png",
