@@ -66,9 +66,13 @@ h2 {
   border-left: solid 0.5em #ffd700;
   text-align: left;
   font: 2em Rajdhani, "Noto Sans JP";
-  color: #ffd700;
+
   text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
   background: transparent;
+
+  color: #eecb05;
+  font-weight: 600;
+  letter-spacing: 1px;
 }
 
 /*****************************/
@@ -122,30 +126,23 @@ a:hover {
   font-size: 0.7em;
 }
 
-.item01 {
+.item01,
+.item02 {
   position: relative;
   width: 6em;
   height: 9em;
-  margin: 0;
   line-height: 1em;
   overflow: hidden;
   opacity: 0;
-}
 
-.item02 {
-  position: relative;
-  width: 6em;
-  height: 12em;
-  margin: 0;
-  line-height: 1em;
-  overflow: hidden;
-  opacity: 0;
-}
-.item01,
-.item02 {
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 12px;
-  padding: 0.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  transition: all 0.3s ease;
 }
 .item01:hover,
 .item02:hover {
@@ -153,17 +150,21 @@ a:hover {
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
   background: rgba(255, 255, 255, 0.1);
 }
+
 .fade-in {
-  animation: fadein 1.5s ease-out forwards;
+  animation: fadein 1.2s ease-out forwards;
 }
+
 @keyframes fadein {
   0% {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(30px) scale(0.9);
+    filter: blur(5px);
   }
   100% {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(0) scale(1);
+    filter: blur(0);
   }
 }
 .item01 img,
@@ -194,6 +195,7 @@ footer > p {
   background: rgba(1, 24, 31, 0.7);
   bottom: 5px;
 }
+
 /*******************************************************/
 /* レスポンシブ対応　メディアクエリを使ってCSSを切り替える */
 /* https://www.design-memo.com/coding/css-media-queries */
