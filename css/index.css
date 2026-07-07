@@ -21,6 +21,16 @@ body {
   background-image: url(../img/7644776.jpg); /*★自分で画像を設定すること。*/
   background-size: cover;
 }
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35); /* làm tối nền */
+  z-index: -1;
+}
 
 header,
 footer,
@@ -55,6 +65,13 @@ header {
   z-index: 10;
 }
 h1 {
+  letter-spacing: 2px;
+}
+
+h2 {
+  margin-bottom: 0.5em;
+}
+h1 {
   font: 2em Rajdhani, "Noto Sans JP";
   color: #ffd700;
   text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
@@ -65,7 +82,7 @@ h2 {
   padding-left: 0.5em;
   border-left: solid 0.5em #ffd700;
   text-align: left;
-  font: 2em Rajdhani, "Noto Sans JP";
+  font: 1.5em Rajdhani, "Noto Sans JP";
 
   text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
   background: transparent;
@@ -87,14 +104,19 @@ main {
 /* セクション(section)        */
 /*****************************/
 .container {
-  margin-top: 1em;
+  margin-top: 2em;
   margin-right: auto;
   margin-left: auto;
-  padding-left: 0.5em;
-  width: 80%;
-  border-radius: 0.5em 1.5em;
-  background-color: rgba(245, 245, 245, 0.6);
-  box-shadow: 0 0 0.5em rgb(73, 72, 72);
+  padding: 1.5em;
+  width: 75%;
+
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5),
+    inset 0 0 10px rgba(255, 255, 255, 0.1);
 }
 main > p {
   font: 1.2em bold;
@@ -182,18 +204,15 @@ a:hover {
 /*****************************/
 /* フッター                   */
 /*****************************/
-footer > p {
-  /*position: absolute;/*←絶対位置*/
-  /*bottom: 5px; /*下に固定*/
-  position: relative;
+footer {
+  position: fixed;
+  bottom: 0;
   width: 100%;
-  margin: 0px;
-  padding: 1px;
-  color: whitesmoke;
-  font: 1em Rajdhani;
-  text-align: center;
-  background: rgba(1, 24, 31, 0.7);
-  bottom: 5px;
+}
+
+footer > p {
+  opacity: 0.7;
+  font-size: 1.2rem;
 }
 
 /*******************************************************/
