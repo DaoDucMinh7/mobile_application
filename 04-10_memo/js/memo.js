@@ -17,9 +17,9 @@ window.addEventListener(
   false
 );
 
-const popup = new Audio("../audio/popup.mp3");
-const succes = new Audio("../audio/succes.mp3");
-const eror = new Audio("../audio/eror.mp3");
+const popup = new Audio("./audio/popup.mp3");
+const succes = new Audio("./audio/succes.mp3");
+const eror = new Audio("./audio/eror.mp3");
 
 function savelocalStorage() {
   const save = document.getElementById("save");
